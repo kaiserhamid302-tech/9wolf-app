@@ -38,7 +38,7 @@
 - The user could not upload the Vega APK and asked to use the official GitHub source instead. APK-specific visual comparison is therefore not available; source inspection cannot verify the exact rendered screens or interaction states.
 - The imported app's prior Android identity and branding were replaced with 9wolf. A new Expo account/project has not yet been connected, and the old Expo project ID must not be reused.
 - Android identity is `com.ninewolf.app`; name, scheme, icon, and splash branding now use 9wolf. The old Expo project ID was removed.
-- A GitHub OAuth integration was attached, but the GitHub API still reports it as not connected, so no repository was created. No fresh Expo project/EAS link, APK, emulator run, or Walton XANON X91 device test is verified.
+- The GitHub API integration still reports as not connected; the private `kaiserhamid302-tech/9wolf-app` repository was created through the authenticated GitHub CLI. No fresh Expo project/EAS link, APK, emulator run, or Walton XANON X91 device test is verified.
 
 ## Verification status
 
